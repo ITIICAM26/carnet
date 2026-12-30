@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#24389c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tile.openstreetmap.org; base-uri 'none'; form-action 'none'">
+<title>Carnet de route</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="vue"></main>
+<div id="pageCarte" hidden>
+  <div class="outilsCarte"><select id="choixJour" aria-label="Jour affiché sur la carte"></select><button id="position" class="bouton">Ma position</button></div>
+  <p id="infoCarte" role="status"></p>
+  <div id="carte"></div>
+</div>
+<nav id="menu" hidden>
+  <a href="#jour">Aujourd'hui</a><a href="#jours">Jours</a><a href="#carte">Carte</a><a href="#contacts">Contacts</a><a href="#plus">Plus</a>
+</nav>
+<script src="leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
